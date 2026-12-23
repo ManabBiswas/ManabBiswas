@@ -63,6 +63,10 @@ I'm a passionate web developer focused on creating innovative and efficient solu
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ManabBiswas&theme=react-dark&area=true&hide_border=true&custom_title=📈%20My%20Contribution%20Graph&bg_color=0D1117&color=79FE96&line=00D9FF&point=FFFFFF&area_color=1F6FEB50" width="95%" alt="Activity Graph"/>
 </div>
 
+### 🏙 3D Contribution Graph
+
+![3D Contribution Graph](https://raw.githubusercontent.com/ManabBiswas/ManabBiswas/output/profile-green-animate.svg)
+
 ## � GitHub Statistics
 
 <div align="center">
