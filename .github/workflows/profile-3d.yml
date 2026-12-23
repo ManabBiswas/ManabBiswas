@@ -1,8 +1,6 @@
 name: Update 3D Contribution Graph
 
 on:
-  schedule:
-    - cron: "30 18 1-31/3 * *"
   workflow_dispatch:
 
 permissions:
@@ -21,15 +19,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Prepare Output
+      - name: Commit Generated Graph
         run: |
-          mkdir -p out
-          cp -r profile-3d-contrib/. out/
-
-      - name: Push Visuals to output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: out
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add profile-3d-contrib/
+          if git commit -m "Update 3D contribution graph"; then
+            git push
+          fi
