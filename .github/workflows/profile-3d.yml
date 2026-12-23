@@ -1,6 +1,9 @@
 name: Update 3D Contribution Graph
 
 on:
+  push:
+    branches:
+      - testing
   workflow_dispatch:
 
 permissions:
